@@ -1,104 +1,129 @@
 {
   "searcher": [
     {
-      "name": "google",
+      "key": "gg",
+      "name": "Google",
       "url": "https://www.google.com/search?q={key}"
     },
     {
-      "name": "bing",
+      "key": "bing",
+      "name": "Bing",
       "url": "https://www.bing.com/search?q={key}"
     },
     {
-      "name": "cnbing",
-      "url": "https://cn.bing.com/search?q={key}"
-    },
-    {
-      "name": "baidu",
+      "key": "bd",
+      "name": "Baidu",
       "url": "https://www.baidu.com/s?wd={key}"
     },
     {
-      "name": "duckduckgo",
+      "key": "ddg",
+      "name": "DuckDuckGo",
       "url": "https://duckduckgo.com/?q={key}"
     },
     {
-      "name": "github",
+      "key": "gh",
+      "name": "Github",
       "url": "https://github.com/search?q={key}"
     },
     {
-      "name": "googlemap",
+      "key": "ggmap",
+      "name": "Google地图",
       "url": "https://www.google.com/maps/search/{key}"
     },
     {
-      "name": "baidumap",
+      "key": "bdmap",
+      "name": "Baidu地图",
       "url": "https://map.baidu.com/search/?querytype=s&wd={key}"
     },
     {
-      "name": "youtube",
+      "key": "yt",
+      "name": "Youtube",
       "url": "https://www.youtube.com/results?search_query={key}"
     },
     {
-      "name": "douyin",
+      "key": "dy",
+      "name": "Douyin",
       "url": "https://www.douyin.com/jingxuan/search/{key}?type=general"
     },
     {
-      "name": "gopkg",
+      "key": "gopkg",
+      "name": "Go Pkg",
       "url": "https://pkg.go.dev/search?q={key}"
     },
     {
-      "name": "stackoverflow",
+      "key": "so",
+      "name": "Stack Overflow",
       "url": "https://stackoverflow.com/search?q={key}"
     },
     {
-      "name": "reddit",
+      "key": "reddit",
+      "name": "Reddit",
       "url": "https://www.reddit.com/search/?q={key}"
     },
     {
-      "name": "archwiki",
+      "key": "aw",
+      "name": "Arch Wiki",
       "url": "https://wiki.archlinux.org/title/Special:Search?search={key}"
     },
     {
-      "name": "man",
+      "key": "man",
+      "name": "Arch Man Pages",
       "url": "https://man.archlinux.org/search?q={key}"
     },
     {
-      "name": "pkgbuild",
+      "key": "pkg",
+      "name": "Arch Packages",
       "url": "https://archlinux.org/packages/?q={key}"
     },
     {
-      "name": "aur",
+      "key": "aur",
+      "name": "AUR",
       "url": "https://aur.archlinux.org/packages?K={key}"
     },
     {
-      "name": "wiki",
+      "key": "wiki",
+      "name": "Wikipedia",
       "url": "https://en.wikipedia.org/w/index.php?search={key}"
     },
     {
-      "name": "zhwiki",
+      "key": "zhwiki",
+      "name": "中文维基",
       "url": "https://zh.wikipedia.org/w/index.php?search={key}"
     },
     {
-      "name": "huggingface",
+      "key": "hf",
+      "name": "Hugging Face",
       "url": "https://huggingface.co/search/full-text?q={key}"
     },
     {
-      "name": "x",
+      "key": "x",
+      "name": "X",
       "url": "https://x.com/search?q={key}&src=typed_query"
     },
     {
+      "key": "javdb",
       "name": "JavDB",
       "url": "https://javdb.com/search?q={key}&f=all"
     },
     {
+      "key": "skrbt",
       "name": "SkrBT",
       "url": "https://skrbtso.cc/search?keyword={key}"
     },
     {
-      "name": "torrentkitty",
+      "key": "tk",
+      "name": "Torrent Kitty",
       "url": "https://www.torrentkitty.tv/search/{key}"
     },
     {
-      "name": "ua9a",
+      "key": "u9",
+      "name": "U9A9",
       "url": "https://u9a9.com/?type=2&search={key}"
+    },
+    {
+      "key": "tcpping",
+      "name": "TCP Ping",
+      "url": "https://tcp.ping.pe/{key}"
     }
   ],
   "links": [
@@ -368,11 +393,6 @@
       "id": "97d3616e-7095-4ce2-bc5e-ef6ff7ed82f0"
     },
     {
-      "name": "PornDude (porn/portal)",
-      "url": "https://theporndude.com",
-      "id": "262d972f-9cad-4292-af4a-bfb3675a0396"
-    },
-    {
       "id": "60b9a360-90f7-4fd4-aeba-4b61d8a23883",
       "name": "FontAwesome (font/symbol)",
       "url": "https://fontawesome.com/icons"
@@ -501,6 +521,51 @@
       "name": "PairDrop (file transfer LAN/WAN)",
       "url": "https://pairdrop.net/",
       "id": "93fbd6c9-7507-4d64-9bfa-43dbce452c9e"
+    },
+    {
+      "name": "Steam社区(game/steam)",
+      "url": "https://steamcommunity.com/",
+      "id": "cd8fb26d-fe52-4ec6-8b4e-50b7cd3e1e10"
+    },
+    {
+      "id": "54fe4088-a22c-4d28-82a4-62bc7a785c9c",
+      "name": "橙果短剧（porn/duanju/chengguo)",
+      "url": "https://qwe.dbcvzuzsw.cc/"
+    },
+    {
+      "name": "ThePornDude (porn/portal)",
+      "url": "https://theporndude.com/",
+      "id": "5b18a375-5f29-4941-9d73-1b960591366d"
+    },
+    {
+      "name": "JavBus (porn)",
+      "url": "https://www.javbus.com/?ref=porndude",
+      "id": "cfe92d12-b6f0-423b-bfb7-eddac9fe671c"
+    },
+    {
+      "name": "TCP Ping (host/test)",
+      "url": "https://tcp.ping.pe",
+      "id": "318fb5d1-8638-4d71-82c1-f4171936438e"
+    },
+    {
+      "name": "快嘴科技（portal)",
+      "url": "https://kkzui.com/",
+      "id": "5d1c9bca-dd63-4101-944d-618b6e086be5"
+    },
+    {
+      "id": "8014e351-6fe6-45b6-a7c3-eba72f396a5f",
+      "name": "Phet (study/simulate)",
+      "url": "https://phet.colorado.edu/zh_CN"
+    },
+    {
+      "name": "身份生成（ID Generate)",
+      "url": "https://www.shenfendaquan.com/",
+      "id": "e5e327e2-07e6-413b-9251-6cebdfe2ca6f"
+    },
+    {
+      "name": "黄果短剧(porn/duanju)",
+      "url": "https://huangguoai.com/",
+      "id": "89719474-9cc5-43a9-931e-baba3ae6eb89"
     }
   ]
 }

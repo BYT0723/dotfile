@@ -1,6 +1,6 @@
 [global]
     origin = top-right
-    width = (200, 800)
+    width = (200, 1000)
     height = (1, 400)
     offset = (5,40)
     frame_width = 1
@@ -28,7 +28,7 @@
     enable_recursive_icon_lookup = true
     icon_theme = "Tela-manjaro-dark"
     min_icon_size = 32
-    max_icon_size = 48
+    max_icon_size = 64
 
     # dmenu path.
     dmenu = "rofi -no-show-icons -no-lazy-grab -no-plugins -dmenu -mesg 'Context Menu'"
@@ -79,6 +79,10 @@
 
 [osd-lyrics]
     appname = "OSD Lyrics"
+    history_ignore = yes
+
+[mpd]
+    appname = "Music Player Daemon"
     history_ignore = yes
 
 [history-ignore]

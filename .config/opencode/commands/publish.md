@@ -1,16 +1,13 @@
 ---
-description: Solo上云(显式调用才用): push分支+建PR,绝不直推main
+description: Solo上云(仅显式调用): push特性分支并创建PR, 不直推base
 ---
 
-You are doing solo cloud publish. ONLY run when user explicitly invoked /publish. NEVER direct-push main/master/release/* from a feature branch. NEVER --force unless user literally says force.
+仅用户显式调用 `/publish` 才执行。只推送特性分支并创建或查看 PR；绝不推送 `main`、`master`、`release/*`，绝不 force push（包括用户要求时），绝不手动删除远程分支。
 
-Context: run `git status`, `git branch --show-current`, `git diff --stat`.
-Target: $ARGUMENTS (empty = current branch).
+目标分支：`$ARGUMENTS` 为空则使用当前分支；非空则使用指定分支。目标必须是当前 worktree 已检出的分支，否则 STOP，避免在错误 worktree 上运行 gates 或推错代码。先用 `git rev-parse --verify refs/heads/<branch>` 确认本地分支存在。
 
-Steps:
-1. Preflight: if worktree dirty, STOP. If on main/master, only allow `git push origin <base>` with explicit user confirm and clean gates, else STOP.
-2. Gates must be green before any push: lint/typecheck/test/build as available. Show `git diff --stat`.
-3. Push feature branch only: `git push -u origin $(git branch --show-current)` (fallback to plain `git push` if upstream exists).
-4. Create PR only if user needs review/backup: `gh pr create --fill`. Default PR body: what/why/verification/risk. Set `squash-merge + auto-delete-branch` as repo default, or `gh pr merge --squash --delete-branch --auto` after CI green.
-5. NEVER auto-merge your own PR without explicit "merge it". NEVER delete remote branch manually — let `gh pr merge --delete-branch` do it.
-6. Report: pushed branch, PR URL, CI status, reminder to run `/ship` for local cleanup after merge.
+1. **Preflight**：依次执行 `git status --short`、`git branch --show-current`、`git worktree list`。工作区不干净则 STOP，让用户自行提交或处理；不得代为混入提交。解析 base：本地 `main` 存在则用 `main`，否则用 `master`；都不存在则 STOP。目标若是 base 或 `release/*` 一律 STOP，不设直推例外。
+2. **Scope + gates**：检查 `git diff --stat <base>...<branch>`、`git log --oneline <base>..<branch>` 和 `git status -sb`，确认只包含本次任务且分支领先 base；记录审核快照 `<branch-before>`（`git rev-parse refs/heads/<branch>`）。push 前运行项目实际存在的 lint / typecheck / test / build gates，任一失败则 STOP；缺失项注明 skip。不得为了通过 gates 修改代码或测试；如需修复，停止并要求先在 feature 分支修复、提交后重跑。
+3. **Push（仅特性分支，幂等）**：gates 完成后再次确认工作区干净，且当前分支及其 HEAD 仍是 `<branch>` / `<branch-before>`；否则 STOP，重新检查 scope 并重跑 gates。若已有 upstream，确认它是 `origin/<branch>`；不是则 STOP。将审核过的 `<branch-before>` 明确推送到 `refs/heads/<branch>`（无 upstream 时推送成功后再设置 tracking）；禁止 force push。若 push 因远端更新而被拒，检查 `git status -sb`，STOP 并要求重新同步、审核和验证，不能强推。其他失败时检查 `gh pr view`；判断不清则 STOP，不重建或改写远端分支。
+4. **PR（幂等）**：先运行 `gh pr view <branch>`；已有 PR 则返回其 URL，否则执行 `gh pr create --base <base> --fill`，并确认描述包含 what / why / verification / risk。若创建因并发而失败，重新运行 `gh pr view <branch>`；只有找到指向预期 base 且内容匹配的 PR 才视为成功，否则 STOP 并报告。只创建/查看 PR，不自动合并。即使 CI 通过，也只有用户在本次明确要求合并时才能运行 `gh pr merge --squash --delete-branch --auto`；不手动 `git push --delete`。
+5. **上报并停止**：汇报 pushed branch、PR URL、`gh pr checks` 状态及 gates 结果。PR 合并后回本地显式调用 `/ship` 清理；本命令不删除本地分支或 worktree。

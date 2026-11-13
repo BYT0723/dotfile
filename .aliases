@@ -42,6 +42,26 @@ alias weather="curl -H 'Accept-Language:'$(echo $LANG | awk -F '_' '{print $1}')
 alias rv='bash ~/.dwm/tools/random_file.sh'
 alias wallpapers='cd ~/.local/share/Steam/steamapps/workshop/content/431960'
 
+# snapper
+alias snapper-clean='sudo ~/.dwm/tools/snapper-clean.sh'
+
+# opencode
+opencode-go-models() {
+    curl -s https://opencode.ai/inference/go/v1/models \
+        -H "Authorization: Bearer $OPENCODE_API_KEY" |
+        jq -r '.data[].id'
+}
+
+# jellyfin video class tool
+av-archive() {
+    local src="${1:-$HOME/Downloads/xunlei}"
+    bash "$HOME/.dwm/tools/avtool.sh" organize "$src" "/mnt/private/share/日产/AV"
+}
+
+av-check() {
+    bash "$HOME/.dwm/tools/avtool.sh" check "$@"
+}
+
 tse() {
     if [ -t 0 ]; then
         trans en:zh -speak "$*"

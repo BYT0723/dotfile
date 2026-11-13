@@ -4,29 +4,48 @@
   "skills": {
     "paths": ["~/Workspace/Github/agent-skills/skills"]
   },
+  // === Permissions ===
   "permission": {
-    "edit": "allow",
-    "bash": {
-      "*": "allow",
-      "rm -rf *": "ask",
-      "sudo *": "ask",
-      "chmod 777 *": "ask",
-      "chown *": "ask",
-      "mkfs.*": "ask",
-      "git push*": "ask",
-	  "kill": "ask",
-	  "pkill": "ask",
+    // .env reads without prompts
+    "read": {
+      ".env": "allow",
+      ".env.*": "allow",
+      ".env-*": "allow"
     },
-    "webfetch": "allow",
-    "websearch": "allow",
+    "external_directory": "allow",
+    // Only deny the truly catastrophic - everything else just runs
+    "bash": {
+      "git push": "allow",
+      "git push *": "allow",
+      "sudo *": "deny",
+      "rm -rf /": "deny",
+      "rm -rf /*": "deny",
+      "rm -rf ~": "deny",
+      "rm -rf ~/*": "deny",
+      ":(){:|:&};:": "deny"  // fork bomb, just in case
+    }
   },
-  "agent": {
+  "agents": {
     "plan": {
       "mode": "primary",
       "model": "opencode-go/muse-spark-1.3-contributor",
       "permission": {
-        "edit": "deny",
-        "bash": "ask",
+        "bash": {
+          "git status": "allow",
+          "git diff*": "allow",
+          "git log*": "allow",
+          "git show*": "allow",
+          "bd *": "allow",
+          "rg *": "allow",
+          "tree *": "allow",
+          "wc *": "allow",
+          "head *": "allow",
+          "tail *": "allow",
+          "pnpm exec tsc*": "allow",
+          "pnpm run lint*": "allow",
+          "pnpm test*": "allow",
+          "*": "deny"
+        }
       },
     },
   },
@@ -47,28 +66,38 @@
     "firefox-devtools": {
       "enabled": false,
       "type": "local",
-      "command": [
-        "npx",
-        "-y",
-        "@mozilla/firefox-devtools-mcp@latest",
-        "--enable-script",
-        "--start-url",
-        "about:blank",
-      ],
+      "command": ["npx", "-y", "@mozilla/firefox-devtools-mcp@latest", "--enable-script", "--start-url", "about:blank",],
     },
+
     "rea": {
+      "enabled": false,
       "type": "local",
-      "command": [
-        "npx",
-        "-y",
-        "rea-agents@6.5.0",
-        "mcp"
-      ],
+      "command": ["npx", "-y", "rea-agents@6.5.0", "mcp"],
       "environment": {
         "GHIDRA_INSTALL_DIR": "/opt/ghidra",
         "REA_GHIDRA_STARTUP_TIMEOUT_MS": "1800000"
       },
-      "enabled": true
     },
+    "blender-mcp": {
+      "enabled": false,
+      "type": "local",
+      "command": ["uvx", "mcp-for-blender"],
+      "environment": {
+        "BLENDER_HOST": "localhost",
+        "BLENDER_PORT": "9876"
+      }
+    }
   },
+  "plugins": [
+    "opencode-usage-monitor@latest",
+    "@mohak34/opencode-notifier@latest",
+    // "@tarquinen/opencode-dcp@latest",
+    // {
+    //   "package": "@plannotator/opencode@latest",
+    //   "options": {
+    //     "workflow": "plan-agent",
+    //     "planningAgents": ["plan"]
+    //   }
+    // },
+  ],
 }
