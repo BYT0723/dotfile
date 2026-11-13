@@ -43,6 +43,10 @@ update:
 	@chmod 0755 ./sing-box/client
 	@chmod 0644 ./sing-box/client/*
 
+	@mkdir -p ./dae
+	@$(RSYNC) /etc/dae/config.dae ./dae/config.dae || { sudo $(RSYNC) /etc/dae/config.dae ./dae/config.dae && sudo chown $(shell id -u):$(shell id -g) ./dae/config.dae; }
+	@chmod 0644 ./dae/config.dae
+
 	@$(RSYNC) ~/.xprofile ./
 	@$(RSYNC) ~/.profile ./
 	@$(RSYNC) ~/.aliases ./
@@ -101,6 +105,9 @@ install: check-decrypted
 	@sudo mkdir -p /etc/sing-box
 	@sudo $(RSYNC) ./sing-box/client/ /etc/sing-box/
 
+	@sudo mkdir -p /etc/dae
+	@sudo $(RSYNC) --no-owner --no-group --chmod=F0640 ./dae/config.dae /etc/dae/config.dae
+
 	@for f in $(DOTFILES); do $(RSYNC) ./$$f ~/$$f; done
 
 	@$(RSYNC) ./.config/ ~/.config/
@@ -124,6 +131,9 @@ install-force: check-decrypted
 
 	@sudo mkdir -p /etc/sing-box
 	@sudo $(RSYNC) $(DRY) --delete ./sing-box/client/ /etc/sing-box/
+
+	@sudo mkdir -p /etc/dae
+	@sudo $(RSYNC) $(DRY) --no-owner --no-group --chmod=F0640 ./dae/config.dae /etc/dae/config.dae
 
 	@for dir in $(CONFIG_DIRS); do \
 		echo "force sync $$dir"; \
