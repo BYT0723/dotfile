@@ -43,17 +43,11 @@ Follow every step inside the loaded skill completely. No skipping, merging, or i
 - Gates: read source and tests first, follow skill+TDD; detect and run lint/typecheck/test/build per repo (declare skip if absent), self-check with `git diff --stat` inside current worktree for unrelated files or debug leftovers.
 - Ending: ask user to choose `/ship` or `/publish`; `/ship` means main session integrates locally then reports done, `/publish` pushes/PRs only on explicit call; never push `main/master/release/*` directly, never auto-merge own PR.
 
-## Test File Ownership (MUST follow)
+## Test File Ownership (default)
 
-- A test file belongs to the **subject under test** (module, script, class) — never to a task, feature, bug, date, or ticket.
-- Before adding a test, find the file that owns that subject and append the case there.
-- Create a new file only when:
-  - the subject has no test file;
-  - the existing file's fixture or runtime environment is incompatible (mock set, real hardware, GPU, daemon);
-  - the existing file exceeds the project's size budget (default: ~1000 lines or 15+ scenarios).
-- Do not copy a per-feature/fix/date naming pattern found in the repo. Follow the documented convention; if there is none, ask. A project may tighten this to `tests/<subject>_test.sh`; this rule is the floor.
-- Whenever you create a file, state why no existing file fits.
-- Never name a test file after an event: `test-fix-x`, `test_20261113`, `x-v2`.
+- One test file per **subject under test** (module, script, class); append new cases to it.
+- Create a new file only when the subject has no test file, the current file's fixture or runtime environment is incompatible (mock set, real hardware, daemon), or the current file has outgrown the project's size budget.
+- Never copy a per-feature/fix/date naming pattern just because it exists. Follow the project's documented layout; if none exists, ask.
 
 ## Parallel Work (multi-agent, MUST follow)
 

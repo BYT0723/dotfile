@@ -9,13 +9,9 @@ electron12-bin
 fcitx5-themes-candlelight
 feishu-bin
 ffcast
-gtk-sharp-2
 kvantum-theme-orchis-git
 kvantum-theme-whitesur-git
-lib32-libwebp
 lib32-vulkan-amdgpu-pro
-libappindicator-gtk2
-libdbusmenu-gtk2
 linuxqq
 mactahoe-gtk-theme
 mpdris2-rs
@@ -31,7 +27,6 @@ resterm-bin
 sacd-extract
 selectdefaultapplication-fork-git
 smem
-steamcmd
 sunloginclient
 taglib1
 tcptraceroute

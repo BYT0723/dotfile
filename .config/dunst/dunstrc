@@ -31,7 +31,7 @@
     max_icon_size = 64
 
     # dmenu path.
-    dmenu = "rofi -no-show-icons -no-lazy-grab -no-plugins -dmenu -mesg 'Context Menu'"
+    dmenu = "~/.dwm/rofi/scripts/dunst-menu.sh"
 
     # Browser for opening urls in context menu.
     browser = /usr/bin/xdg-open

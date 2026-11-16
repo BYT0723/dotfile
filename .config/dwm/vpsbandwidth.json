@@ -1,0 +1,9 @@
+{
+  "provider": "dedione",
+  "interval": 1800,
+  "dedione": {
+    "product_id": 11239,
+    "svs": 4442,
+    "auth_token": ""
+  }
+}

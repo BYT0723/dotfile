@@ -3,7 +3,7 @@
 acpi
 aerc
 alacritty
-albert-git
+albert
 alsa-utils
 amd-ucode
 amdgpu_top
@@ -155,6 +155,7 @@ linux-lts-docs
 linux-lts-headers
 linuxqq
 lld
+localsend
 lolcat
 lsp-plugins-lv2
 lxappearance
@@ -163,6 +164,7 @@ mactahoe-gtk-theme
 maim
 make
 mariadb-libs
+mate-polkit
 mda.lv2
 mesa-utils
 meson
@@ -247,6 +249,9 @@ pipewire-jack
 pipewire-pulse
 pipewire-zeroconf
 pnpm
+polkit-gnome
+polkit-kde-agent
+polkit-qt6
 polybar
 poppler
 portable
