@@ -19,12 +19,13 @@
       "random_video_dir": "~/Desktop/Wallpapers/landscape/video/NSFW/light",
       "random": 1,
       "duration": 30,
-      "random_type": "image",
+      "random_type": "web",
       "video-render": {
         "fps": 60
       },
       "random_image_dir_dark": "~/Desktop/Wallpapers/landscape/image/common/dark",
-      "random_video_dir_dark": "~/Desktop/Wallpapers/landscape/video/NSFW/dark"
+      "random_video_dir_dark": "~/Desktop/Wallpapers/landscape/video/NSFW/dark",
+      "random_web_dir": "~/Desktop/Wallpapers/web"
     },
     "DP-1": {
       "random_image_dir": "~/Desktop/Wallpapers/landscape/image/common/light",

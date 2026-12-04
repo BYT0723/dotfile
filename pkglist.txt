@@ -6,7 +6,9 @@ alacritty
 albert
 alsa-utils
 amd-ucode
+amdgpu-pro-oglp
 amdgpu_top
+amf-amdgpu-pro
 android-tools
 another-redis-desktop-manager-bin
 appmenu-gtk-module
@@ -36,6 +38,7 @@ bluez-utils
 borg
 brightnessctl
 btop
+bun
 calf
 catimg
 cava
@@ -63,7 +66,6 @@ droidcam
 dunst
 easyeffects
 efibootmgr
-epiphany
 ex-vi-compat
 fastfetch
 fcitx5
@@ -111,10 +113,12 @@ gst-libav
 gst-plugins-bad
 gst-plugins-good
 gst-plugins-ugly
+gtk4-layer-shell
 gum
 gvfs
 gvfs-smb
 helvum
+hmcl-bin
 hspell
 htop
 imv
@@ -134,6 +138,7 @@ lact
 lazydocker
 lazygit
 lemurs
+lib32-amdgpu-pro-oglp
 lib32-mesa
 lib32-pipewire
 lib32-pipewire-jack
@@ -160,11 +165,11 @@ lolcat
 lsp-plugins-lv2
 lxappearance
 lxsession
-mactahoe-gtk-theme
 maim
 make
 mariadb-libs
 mate-polkit
+mate-power-manager
 mda.lv2
 mesa-utils
 meson
@@ -184,7 +189,6 @@ ncdu
 ncmpcpp
 ncpamixer
 neomutt
-neovide
 neovim
 net-snmp
 net-tools
@@ -266,7 +270,6 @@ python-pynvim
 python-truststore
 qbittorrent
 qqmusic-bin
-qt5-virtualkeyboard
 qt5ct
 qt6-virtualkeyboard
 qt6ct
@@ -312,7 +315,6 @@ steam
 sunloginclient
 systray-x-common
 tcptraceroute
-tela-icon-theme-git
 telegram-desktop
 thunderbird
 tidy
@@ -412,13 +414,14 @@ viewnior
 vim
 virtualbox
 vlc
-vorta
+vulkan-amdgpu-pro
 vulkan-radeon
 w3m
 webkit2gtk-4.1
 wechat-bin
 wemeet-bin
 wget
+whitesur-cursor-theme-git
 wine
 wine-mono
 wireless-regdb

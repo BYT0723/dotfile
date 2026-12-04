@@ -8,7 +8,7 @@
     "transition_anchor": "before"
   },
   "cursor": {
-    "theme": "Bibata-Modern-Ice",
+    "theme": "WhiteSur Cursors",
     "size": 28
   },
   "dpi": 96,
@@ -21,10 +21,10 @@
     "rofi": "paper",
     "fcitx5": "macOS-light",
     "kitty": "Tokyo Night Day",
-    "icon": "Tela-manjaro-light",
-    "gtk": "Orchis-Light",
-    "qt": "Orchis-solid",
-    "colorscheme": "tokyonight-day"
+    "colorscheme": "tokyonight-day",
+    "icon": "WhiteSur-light",
+    "gtk": "WhiteSur-Light",
+    "qt": "WhiteSur"
   },
   "dark": {
     "brightness": {
@@ -35,9 +35,9 @@
     "rofi": "onedark",
     "fcitx5": "macOS-dark",
     "kitty": "Tokyo Night",
-    "icon": "Tela-manjaro-dark",
-    "gtk": "Orchis-Dark",
-    "qt": "Orchis-solidDark",
-    "colorscheme": "tokyonight-night"
+    "colorscheme": "tokyonight-night",
+    "icon": "WhiteSur-dark",
+    "gtk": "WhiteSur-Dark",
+    "qt": "WhiteSurDark"
   }
 }

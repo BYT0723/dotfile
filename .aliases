@@ -16,8 +16,6 @@ alias lg='lazygit'
 alias ld='lazydocker'
 alias le='yazi'
 alias lm='aerc'
-# translate
-alias ts='ydict -v 1 -c'
 
 alias cal='cal -s'
 alias ccal='ccal -u'
@@ -64,16 +62,16 @@ av-check() {
 
 tse() {
     if [ -t 0 ]; then
-        trans en:zh -speak "$*"
+        trans en:zh "$*"
     else
-        trans en:zh -speak "$(cat)"
+        trans en:zh "$(cat)"
     fi
 }
 
 tsc() {
     if [ -t 0 ]; then
-        trans zh:en -speak "$*"
+        trans zh:en "$*"
     else
-        trans zh:en -speak "$(cat)"
+        trans zh:en "$(cat)"
     fi
 }

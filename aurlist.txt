@@ -1,5 +1,6 @@
 1password-cli
-android-sdk-platform-tools
+amdgpu-pro-oglp
+amf-amdgpu-pro
 another-redis-desktop-manager-bin
 aurelia-bin
 bgutil-ytdlp-pot-provider
@@ -11,9 +12,9 @@ feishu-bin
 ffcast
 kvantum-theme-orchis-git
 kvantum-theme-whitesur-git
+lib32-amdgpu-pro-oglp
 lib32-vulkan-amdgpu-pro
 linuxqq
-mactahoe-gtk-theme
 mpdris2-rs
 mpv-playlistmanager-git
 ncpamixer
@@ -22,7 +23,6 @@ noto-fonts-cjk-fontconfig
 oneko
 osdlyrics-git
 qqmusic-bin
-qt5-virtualkeyboard
 resterm-bin
 sacd-extract
 selectdefaultapplication-fork-git
@@ -37,8 +37,10 @@ ttf-wps-fonts
 typora
 v4l2loopback-dc-dkms
 ventoy-bin
+vulkan-amdgpu-pro
 wechat-bin
 wemeet-bin
+whitesur-cursor-theme-git
 xautolock
 xrectsel
 xunlei-bin

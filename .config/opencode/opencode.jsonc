@@ -1,6 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "opencode-go/muse-spark-1.3-contributor",
+  "model": "opencode-go/deepseek-v4.1-flash",
   "skills": {
     "paths": ["~/Workspace/Github/agent-skills/skills"]
   },
@@ -28,7 +28,7 @@
   "agents": {
     "plan": {
       "mode": "primary",
-      "model": "opencode-go/muse-spark-1.3-contributor",
+      "model": "opencode-go/deepseek-v4.1-flash",
       "permission": {
         "bash": {
           "git status": "allow",
@@ -90,14 +90,7 @@
   },
   "plugins": [
     "opencode-usage-monitor@latest",
-    "@mohak34/opencode-notifier@latest",
-    // "@tarquinen/opencode-dcp@latest",
-    // {
-    //   "package": "@plannotator/opencode@latest",
-    //   "options": {
-    //     "workflow": "plan-agent",
-    //     "planningAgents": ["plan"]
-    //   }
-    // },
+    "@mohak34/opencode-notifier@latest"
   ],
+  "lsp": true,
 }

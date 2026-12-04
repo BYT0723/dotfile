@@ -130,442 +130,737 @@
     {
       "id": "b55e88b0-7a66-4ece-a18e-c77d15a52784",
       "name": "Google",
-      "url": "https://www.google.com/"
+      "url": "https://www.google.com/",
+      "tags": []
     },
     {
       "id": "b65abe83-48de-4ec3-9de7-ecff442bec18",
       "name": "Bing (CN)",
-      "url": "https://cn.bing.com/"
+      "url": "https://cn.bing.com/",
+      "tags": []
     },
     {
       "id": "3828e5eb-8f62-493c-8e74-52e21a88695a",
       "name": "Yandex",
-      "url": "https://yandex.com/"
+      "url": "https://yandex.com/",
+      "tags": []
     },
     {
       "id": "6e9a1954-1a11-4d4d-8fab-37625f28b074",
       "name": "Github",
-      "url": "https://github.com/"
+      "url": "https://github.com/",
+      "tags": []
     },
     {
       "name": "GMail",
       "url": "https://mail.google.com/",
-      "id": "fb7ea384-a754-4d18-9067-305759dd43f0"
+      "id": "fb7ea384-a754-4d18-9067-305759dd43f0",
+      "tags": []
     },
     {
       "name": "QQMail",
       "url": "https://mail.qq.com/",
-      "id": "5d71182a-4370-4875-a2b9-7f4143c24e9d"
+      "id": "5d71182a-4370-4875-a2b9-7f4143c24e9d",
+      "tags": []
     },
     {
       "name": "163Mail",
       "url": "https://mail.163.com/",
-      "id": "6b94c6fe-88c2-495a-9cee-10585783e5de"
+      "id": "6b94c6fe-88c2-495a-9cee-10585783e5de",
+      "tags": []
     },
     {
       "name": "Youtube",
       "url": "https://youtube.com/",
-      "id": "87456d6d-43a7-4a34-bd3e-b9589efb7bec"
+      "id": "87456d6d-43a7-4a34-bd3e-b9589efb7bec",
+      "tags": []
     },
     {
       "id": "5cb1b755-cb7a-473a-a3b1-c7c5c148802c",
-      "name": "抖音 (video/douyin)",
-      "url": "https://douyin.com/"
+      "name": "抖音",
+      "url": "https://douyin.com/",
+      "tags": [
+        "video",
+        "douyin"
+      ]
     },
     {
       "id": "52d3a550-a56b-4d37-8f12-92861f83fd90",
       "name": "X (twitter)",
-      "url": "https://x.com/"
+      "url": "https://x.com/",
+      "tags": []
     },
     {
-      "name": "Twitch (live)",
+      "name": "Twitch",
       "url": "https://twitch.com/",
-      "id": "ad643320-6db5-449f-8725-8c9c7cd94a11"
+      "id": "ad643320-6db5-449f-8725-8c9c7cd94a11",
+      "tags": [
+        "live"
+      ]
     },
     {
       "id": "9e2700e7-3b6f-4841-b7b8-6cd5e7a7e071",
       "name": "Leetcode",
-      "url": "https://leetcode.cn/"
+      "url": "https://leetcode.cn/",
+      "tags": []
     },
     {
-      "name": "Go Package Doc (golang/doc)",
+      "name": "Go Package Doc",
       "url": "https://pkg.go.dev/",
-      "id": "ff7df25f-6cbe-407a-9bea-2ffc8104fe56"
+      "id": "ff7df25f-6cbe-407a-9bea-2ffc8104fe56",
+      "tags": [
+        "golang",
+        "doc"
+      ]
     },
     {
       "id": "676cc292-db17-43c4-9011-7ea20fe47fcf",
-      "name": "ChatGPT (ai/chat)",
-      "url": "https://chatgpt.com"
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com",
+      "tags": [
+        "ai",
+        "chat"
+      ]
     },
     {
-      "name": "DeepSeek (ai/chat)",
+      "name": "DeepSeek",
       "url": "https://chat.deepseek.com",
-      "id": "9482ef2a-56c2-4292-a7fa-13d6f5f2dfc5"
+      "id": "9482ef2a-56c2-4292-a7fa-13d6f5f2dfc5",
+      "tags": [
+        "ai",
+        "chat"
+      ]
     },
     {
-      "name": "DeepSeek API Usage (ai)",
+      "name": "DeepSeek API Usage",
       "url": "https://platform.deepseek.com/usage",
-      "id": "5df4f367-048c-43e8-919f-ed14960d6e0a"
+      "id": "5df4f367-048c-43e8-919f-ed14960d6e0a",
+      "tags": [
+        "ai"
+      ]
     },
     {
       "name": "QQMusic",
       "url": "https://y.qq.com/",
-      "id": "2309d138-930f-410c-94b4-111c54d0e9bb"
+      "id": "2309d138-930f-410c-94b4-111c54d0e9bb",
+      "tags": []
     },
     {
-      "name": "HiRes Forum (Music)",
+      "name": "HiRes Forum",
       "url": "https://www.hi-res.com.cn/",
-      "id": "f7b5c447-3c00-41b7-9c43-b1066ad26037"
+      "id": "f7b5c447-3c00-41b7-9c43-b1066ad26037",
+      "tags": [
+        "Music"
+      ]
     },
     {
       "name": "Netease Cloud Music",
       "url": "https://music.163.com/",
-      "id": "20a890a7-0053-4783-8811-d00b95f98781"
+      "id": "20a890a7-0053-4783-8811-d00b95f98781",
+      "tags": []
     },
     {
-      "name": "Google Translate (translate)",
+      "name": "Google Translate",
       "url": "https://translate.google.com/",
-      "id": "c65cdd03-21fa-486b-bdd2-5afa181150b1"
+      "id": "c65cdd03-21fa-486b-bdd2-5afa181150b1",
+      "tags": [
+        "translate"
+      ]
     },
     {
       "id": "838d691d-e93b-4b10-9129-e965f48148fa",
       "name": "ArchLinux App Wiki",
-      "url": "https://wiki.archlinux.org/title/List_of_applications"
+      "url": "https://wiki.archlinux.org/title/List_of_applications",
+      "tags": []
     },
     {
-      "name": "Awesome Neovim (nvim/plugin)",
+      "name": "Awesome Neovim",
       "url": "https://github.com/rockerBOO/awesome-neovim",
-      "id": "5d2d53ff-6f19-439c-9c57-1733e8822572"
+      "id": "5d2d53ff-6f19-439c-9c57-1733e8822572",
+      "tags": [
+        "nvim",
+        "plugin"
+      ]
     },
     {
-      "name": "Neovim Lsp Config (nvim/lsp)",
+      "name": "Neovim Lsp Config",
       "url": "https://github.com/neovim/nvim-lspconfig/blob/master/doc/configs.md",
-      "id": "f3579233-d0bf-4b4a-9768-55e94313fd38"
+      "id": "f3579233-d0bf-4b4a-9768-55e94313fd38",
+      "tags": [
+        "nvim",
+        "lsp"
+      ]
     },
     {
-      "name": "Neovim Documents (nvim/doc)",
+      "name": "Neovim Documents",
       "url": "https://neovim.io/doc/user/",
-      "id": "6272ca82-fe37-4799-9c1d-4f1aef115040"
+      "id": "6272ca82-fe37-4799-9c1d-4f1aef115040",
+      "tags": [
+        "nvim",
+        "doc"
+      ]
     },
     {
-      "name": "Sing-Box Documents (singbox)",
+      "name": "Sing-Box Documents",
       "url": "https://sing-box.sagernet.org/",
-      "id": "a6ef2cda-7c86-479e-a72b-0724e8eb37ab"
+      "id": "a6ef2cda-7c86-479e-a72b-0724e8eb37ab",
+      "tags": [
+        "singbox"
+      ]
     },
     {
-      "name": "Sing-Box UI (singbox/ui)",
+      "name": "Sing-Box UI",
       "url": "http://127.0.0.1:9090/",
-      "id": "608a451b-8fa0-4822-9ee8-592c4a64090b"
+      "id": "608a451b-8fa0-4822-9ee8-592c4a64090b",
+      "tags": [
+        "singbox",
+        "ui"
+      ]
     },
     {
       "name": "Trojan-Go Documents",
       "url": "https://p4gefau1t.github.io/trojan-go/",
-      "id": "25b0e08d-29d0-416f-8762-da17151362f4"
+      "id": "25b0e08d-29d0-416f-8762-da17151362f4",
+      "tags": []
     },
     {
       "name": "Rofi Bash Scripts",
       "url": "https://github.com/adi1090x/rofi",
-      "id": "db4c4f87-cf50-4465-b971-f744a46502f6"
+      "id": "db4c4f87-cf50-4465-b971-f744a46502f6",
+      "tags": []
     },
     {
       "id": "e7b6fc12-92b8-4aba-90b4-88e19e496d1c",
-      "name": "NerdFonts (font/symbol)",
-      "url": "https://www.nerdfonts.com/cheat-sheet"
+      "name": "NerdFonts",
+      "url": "https://www.nerdfonts.com/cheat-sheet",
+      "tags": [
+        "font",
+        "symbol"
+      ]
     },
     {
       "id": "9c186ba9-72a2-4fb5-86b9-590d599d96f7",
-      "name": "Bandwagon (network/host)",
-      "url": "https://bandwagonhost.com/"
+      "name": "Bandwagon",
+      "url": "https://bandwagonhost.com/",
+      "tags": [
+        "network",
+        "host"
+      ]
     },
     {
-      "name": "Bandwagon Mirror (network/host)",
+      "name": "Bandwagon Mirror",
       "url": "https://bwh81.net/",
-      "id": "efc9f67e-f1d6-4454-ab82-d86e1ae7eff1"
+      "id": "efc9f67e-f1d6-4454-ab82-d86e1ae7eff1",
+      "tags": [
+        "network",
+        "host"
+      ]
     },
     {
-      "name": "Dedione (network/host)",
+      "name": "Dedione",
       "url": "https://dedione.com/clientarea.php/",
-      "id": "9448acb0-80be-4b60-84cc-a3194b36802d"
+      "id": "9448acb0-80be-4b60-84cc-a3194b36802d",
+      "tags": [
+        "network",
+        "host"
+      ]
     },
     {
-      "name": "Namesilo (network/domain)",
+      "name": "Namesilo",
       "url": "https://www.namesilo.com/account_domain_manage_dns.php",
-      "id": "730a8ac6-f394-4e44-9d2b-fe07d3d7cfd3"
+      "id": "730a8ac6-f394-4e44-9d2b-fe07d3d7cfd3",
+      "tags": [
+        "network",
+        "domain"
+      ]
     },
     {
       "id": "6562e65e-b731-42bc-b3a2-de523bfd2cb2",
-      "name": "Cloudflare (network/domain/cdn)",
-      "url": "https://dash.cloudflare.com/036bf795ccb45f6695b33920cbf897f4/home/overview"
+      "name": "Cloudflare",
+      "url": "https://dash.cloudflare.com/036bf795ccb45f6695b33920cbf897f4/home/overview",
+      "tags": [
+        "network",
+        "domain",
+        "cdn"
+      ]
     },
     {
       "id": "56ece9e0-185a-4e74-86f3-8f493bd8bbcf",
-      "name": "ZeroTier (network/virtual lan)",
-      "url": "https://my.zerotier.com/network/88503383908a87a7"
+      "name": "ZeroTier",
+      "url": "https://my.zerotier.com/network/88503383908a87a7",
+      "tags": [
+        "network",
+        "virtual lan"
+      ]
     },
     {
-      "name": "F95zone (game/forum)",
+      "name": "F95zone",
       "url": "https://f95zone.to/",
-      "id": "079d4ec4-1508-47d7-867d-350343636bae"
+      "id": "079d4ec4-1508-47d7-867d-350343636bae",
+      "tags": [
+        "game",
+        "forum"
+      ]
     },
     {
-      "name": "赛博徒步-螯太线 (game/aotaixian)",
+      "name": "赛博徒步-螯太线",
       "url": "https://cyberhiking.com/",
-      "id": "d847d9e6-c8ce-44b9-9d70-57c29f14eeec"
+      "id": "d847d9e6-c8ce-44b9-9d70-57c29f14eeec",
+      "tags": [
+        "game",
+        "aotaixian"
+      ]
     },
     {
       "id": "f1f36290-e49c-4219-8eab-862ee206c685",
-      "name": "Wallhaven (wallpaper)",
-      "url": "https://wallhaven.cc/"
+      "name": "Wallhaven",
+      "url": "https://wallhaven.cc/",
+      "tags": [
+        "wallpaper"
+      ]
     },
     {
       "id": "872c4626-05dc-44b6-a51e-09973f11a62c",
-      "name": "BiliBili Live Setting (live)",
-      "url": "https://link.bilibili.com/p/center/index#/my-room/start-live"
+      "name": "BiliBili Live Setting",
+      "url": "https://link.bilibili.com/p/center/index#/my-room/start-live",
+      "tags": [
+        "live"
+      ]
     },
     {
       "id": "f08a52fe-83fd-49c5-991a-33d6efd9db89",
-      "name": "SkrBT (search/bt/torrent)",
-      "url": "https://skrbtso.cc/"
+      "name": "SkrBT",
+      "url": "https://skrbtso.cc/",
+      "tags": [
+        "search",
+        "bt",
+        "torrent"
+      ]
     },
     {
-      "name": "The Pirate Bay (search/bt/torrent)",
+      "name": "The Pirate Bay",
       "url": "https://thepiratebay.org/",
-      "id": "9abd7b80-256b-4bbb-8c1b-4080ee2c316a"
+      "id": "9abd7b80-256b-4bbb-8c1b-4080ee2c316a",
+      "tags": [
+        "search",
+        "bt",
+        "torrent"
+      ]
     },
     {
       "id": "eb4e8517-8d38-41ba-9d6a-ef72b53faa8a",
-      "name": "Torrent Kitty(search/bt/torrent)",
-      "url": "https://www.torrentkitty.tv/search/"
+      "name": "Torrent Kitty",
+      "url": "https://www.torrentkitty.tv/search/",
+      "tags": [
+        "search",
+        "bt",
+        "torrent"
+      ]
     },
     {
       "id": "9bcf1c36-83ae-48ff-8ee5-ab52c1cac250",
-      "name": "Minecraft Wiki (game/mc)",
-      "url": "https://zh.minecraft.wiki/"
+      "name": "Minecraft Wiki",
+      "url": "https://zh.minecraft.wiki/",
+      "tags": [
+        "game",
+        "mc"
+      ]
     },
     {
-      "name": "blablalink (nikke/forum)",
+      "name": "blablalink",
       "url": "https://www.blablalink.com/",
-      "id": "9eac723b-9632-4de7-aa16-03d78d355759"
+      "id": "9eac723b-9632-4de7-aa16-03d78d355759",
+      "tags": [
+        "nikke",
+        "forum"
+      ]
     },
     {
-      "name": "PornHub (porn/video)",
+      "name": "PornHub",
       "url": "https://pornhub.com/",
-      "id": "3e931ab3-db3e-403e-83eb-84340fec039a"
+      "id": "3e931ab3-db3e-403e-83eb-84340fec039a",
+      "tags": [
+        "porn",
+        "video"
+      ]
     },
     {
-      "name": "91Porny (porn)",
+      "name": "91Porny",
       "url": "https://91porny.com/",
-      "id": "444751df-fd99-4155-b7af-844cdc54a5d5"
+      "id": "444751df-fd99-4155-b7af-844cdc54a5d5",
+      "tags": [
+        "porn"
+      ]
     },
     {
-      "name": "91Porn (porn)",
+      "name": "91Porn",
       "url": "https://91porn.com/",
-      "id": "5d6f0150-1703-4992-99fa-4d2a856548ea"
+      "id": "5d6f0150-1703-4992-99fa-4d2a856548ea",
+      "tags": [
+        "porn"
+      ]
     },
     {
-      "name": "JavDB (porn/av)",
+      "name": "JavDB",
       "url": "https://javdb.com/",
-      "id": "c85f83d8-d6d1-4732-97a2-6594315dd7ba"
+      "id": "c85f83d8-d6d1-4732-97a2-6594315dd7ba",
+      "tags": [
+        "porn",
+        "av"
+      ]
     },
     {
-      "name": "JableTV (porn/av)",
+      "name": "JableTV",
       "url": "https://jable.tv/",
-      "id": "2c2e3069-de7d-4e71-9a98-417e13003776"
+      "id": "2c2e3069-de7d-4e71-9a98-417e13003776",
+      "tags": [
+        "porn",
+        "av"
+      ]
     },
     {
-      "name": "Netflav (porn/av)",
+      "name": "Netflav",
       "url": "https://netflav.tv/",
-      "id": "daeaa276-4df8-4d69-9eb3-f6b5013f59cf"
+      "id": "daeaa276-4df8-4d69-9eb3-f6b5013f59cf",
+      "tags": [
+        "porn",
+        "av"
+      ]
     },
     {
-      "name": "Hanime1 (porn/anime)",
+      "name": "Hanime1",
       "url": "https://hanime1.me/",
-      "id": "b60d06e1-95cf-4f27-ad6b-5149d76983b5"
+      "id": "b60d06e1-95cf-4f27-ad6b-5149d76983b5",
+      "tags": [
+        "porn",
+        "anime"
+      ]
     },
     {
-      "name": "Hanime (porn/anime)",
+      "name": "Hanime",
       "url": "https://hanime.tv/",
-      "id": "b533b89a-74bd-4763-a912-f0d86cc21b82"
+      "id": "b533b89a-74bd-4763-a912-f0d86cc21b82",
+      "tags": [
+        "porn",
+        "anime"
+      ]
     },
     {
-      "name": "草榴(porn/forum/caoliu)",
+      "name": "草榴",
       "url": "https://t66y.com/",
-      "id": "97d3616e-7095-4ce2-bc5e-ef6ff7ed82f0"
+      "id": "97d3616e-7095-4ce2-bc5e-ef6ff7ed82f0",
+      "tags": [
+        "porn",
+        "forum",
+        "caoliu"
+      ]
     },
     {
       "id": "60b9a360-90f7-4fd4-aeba-4b61d8a23883",
-      "name": "FontAwesome (font/symbol)",
-      "url": "https://fontawesome.com/icons"
+      "name": "FontAwesome",
+      "url": "https://fontawesome.com/icons",
+      "tags": [
+        "font",
+        "symbol"
+      ]
     },
     {
-      "name": "Tiktok (video)",
+      "name": "Tiktok",
       "url": "https://tiktok.com",
-      "id": "966eb902-6ded-417a-9d9c-aaafa7468d9e"
+      "id": "966eb902-6ded-417a-9d9c-aaafa7468d9e",
+      "tags": [
+        "video"
+      ]
     },
     {
       "name": "Google Maps",
       "url": "https://www.google.com/maps",
-      "id": "23f8df8e-aa6a-410b-bd79-d8eceb2a6124"
+      "id": "23f8df8e-aa6a-410b-bd79-d8eceb2a6124",
+      "tags": []
     },
     {
       "name": "Baidu Maps",
       "url": "https://map.baidu.com",
-      "id": "66799bc2-9dad-4283-9031-12165f58f3ca"
+      "id": "66799bc2-9dad-4283-9031-12165f58f3ca",
+      "tags": []
     },
     {
       "name": "GaoDe Maps",
       "url": "https://ditu.amap.com/",
-      "id": "0ba672a4-284e-41bf-8212-26864c25d88f"
+      "id": "0ba672a4-284e-41bf-8212-26864c25d88f",
+      "tags": []
     },
     {
       "id": "d7d1c4f5-e1ac-41cd-bc18-ed028f8b705d",
-      "name": "Boss直聘 (work/job)",
-      "url": "https://www.zhipin.com"
+      "name": "Boss直聘",
+      "url": "https://www.zhipin.com",
+      "tags": [
+        "work",
+        "job"
+      ]
     },
     {
       "id": "8deeed2d-50c2-4f60-a5d9-144a4e551769",
-      "name": "淘宝 (taobao/shop)",
-      "url": "https://www.taobao.com/"
+      "name": "淘宝",
+      "url": "https://www.taobao.com/",
+      "tags": [
+        "taobao",
+        "shop"
+      ]
     },
     {
       "id": "ad3362be-ae8f-4734-a20f-9b6104f6ae01",
       "name": "Archlinux CN Forum",
-      "url": "https://forum.archlinuxcn.org/"
+      "url": "https://forum.archlinuxcn.org/",
+      "tags": []
     },
     {
       "id": "e5dd4552-5e56-4961-8fc9-56847b37c872",
-      "name": "51吃瓜 (51cg/porn/chigua)",
-      "url": "https://chigua.com/"
+      "name": "51吃瓜",
+      "url": "https://chigua.com/",
+      "tags": [
+        "51cg",
+        "porn",
+        "chigua"
+      ]
     },
     {
-      "name": "每日大赛 (mrds/porn)",
-      "url": "https://mrdsk.com/",
-      "id": "3c7779c1-a69b-4b5c-8c82-9ecff2d8d8d9"
+      "id": "3c7779c1-a69b-4b5c-8c82-9ecff2d8d8d9",
+      "name": "每日大赛",
+      "url": "https://mrds.com/",
+      "tags": [
+        "mrds",
+        "porn"
+      ]
     },
     {
-      "name": "hltv (game/cs2)",
+      "name": "hltv",
       "url": "https://www.hltv.org/",
-      "id": "ac6dac12-21e7-489a-8fe9-53a6e3107eb2"
+      "id": "ac6dac12-21e7-489a-8fe9-53a6e3107eb2",
+      "tags": [
+        "game",
+        "cs2"
+      ]
     },
     {
-      "name": "porn4fans (porn/onlyfans)",
+      "name": "porn4fans",
       "url": "https://www.porn4fans.com/",
-      "id": "6bac840b-1161-4c41-9062-f18bc6333d07"
+      "id": "6bac840b-1161-4c41-9062-f18bc6333d07",
+      "tags": [
+        "porn",
+        "onlyfans"
+      ]
     },
     {
       "id": "cb40e68c-afbe-47b9-b51c-887f416b912e",
-      "name": "Zoom Earth (weather/typhoon)",
-      "url": "https://zoom.earth"
+      "name": "Zoom Earth",
+      "url": "https://zoom.earth",
+      "tags": [
+        "weather",
+        "typhoon"
+      ]
     },
     {
-      "name": "中央气象台台风网 (weather/typhoon)",
+      "name": "中央气象台台风网",
       "url": "https://typhoon.nmc.cn/web.html",
-      "id": "bb61c07d-05a9-48bb-a74c-05be8ce2b8a8"
+      "id": "bb61c07d-05a9-48bb-a74c-05be8ce2b8a8",
+      "tags": [
+        "weather",
+        "typhoon"
+      ]
     },
     {
-      "name": "句乐部(study/english)",
+      "name": "句乐部",
       "url": "https://julebu.co",
-      "id": "783395de-e299-4be8-beaf-8c6b49f94875"
+      "id": "783395de-e299-4be8-beaf-8c6b49f94875",
+      "tags": [
+        "study",
+        "english"
+      ]
     },
     {
-      "name": "Qwerty Learner (study/english)",
+      "name": "Qwerty Learner",
       "url": "https://qwertylearner.cn/",
-      "id": "7b219210-b49c-4dbe-987e-6856a960db10"
+      "id": "7b219210-b49c-4dbe-987e-6856a960db10",
+      "tags": [
+        "study",
+        "english"
+      ]
     },
     {
-      "name": "句乐部 Global (study/english)",
+      "name": "句乐部 Global",
       "url": "https://julebu.ai",
-      "id": "1c289ac7-441c-43cc-9401-1e210c7231bb"
+      "id": "1c289ac7-441c-43cc-9401-1e210c7231bb",
+      "tags": [
+        "study",
+        "english"
+      ]
     },
     {
       "name": "ASMR资源",
       "url": "https://www.asmrgay.com/asmr",
-      "id": "2bdaf029-b2fa-42d2-bc98-809a311a5c2d"
+      "id": "2bdaf029-b2fa-42d2-bc98-809a311a5c2d",
+      "tags": []
     },
     {
-      "name": "玩机器直播间 (stream/wanjiqi/live)",
+      "name": "玩机器直播间",
       "url": "https://www.douyu.com/6657",
-      "id": "c339d32e-c82c-4dbe-a955-687c01443565"
+      "id": "c339d32e-c82c-4dbe-a955-687c01443565",
+      "tags": [
+        "stream",
+        "wanjiqi",
+        "live"
+      ]
     },
     {
+      "id": "2a51abe8-123c-43a0-9965-5d7bd833438d",
       "name": "Typing Test",
       "url": "https://www.typing.com/student/",
-      "id": "2a51abe8-123c-43a0-9965-5d7bd833438d"
+      "tags": [
+        "learn",
+        "typing"
+      ]
     },
     {
       "name": "Free Font",
       "url": "https://wangchujiang.com/free-font/",
-      "id": "fa374e1f-c707-4463-8a61-d6597da27223"
+      "id": "fa374e1f-c707-4463-8a61-d6597da27223",
+      "tags": []
     },
     {
-      "name": "弗一把 (cs2/game/fuyiba)",
+      "name": "弗一把",
       "url": "https://shnlfriberg.online/",
-      "id": "593c5e56-6f4b-455c-8a13-7c6eff16c362"
+      "id": "593c5e56-6f4b-455c-8a13-7c6eff16c362",
+      "tags": [
+        "cs2",
+        "game",
+        "fuyiba"
+      ]
     },
     {
-      "name": "UA9A (resources)",
+      "name": "UA9A",
       "url": "https://u9a9.com/",
-      "id": "9b698b17-e9c5-472a-8d7e-247576f98243"
+      "id": "9b698b17-e9c5-472a-8d7e-247576f98243",
+      "tags": [
+        "resources"
+      ]
     },
     {
       "id": "f93e16b3-db50-4591-a72a-68b194f5d783",
-      "name": "VPS Hub (vps/host rank)",
-      "url": "https://vpshub.org/zh/"
+      "name": "VPS Hub",
+      "url": "https://vpshub.org/zh/",
+      "tags": [
+        "vps",
+        "host rank"
+      ]
     },
     {
       "id": "abfbb0b8-2758-4d0e-80e4-6dca00e436d5",
-      "name": "SQUIGLINK (EQ调节)",
-      "url": "https://squig.link/"
+      "name": "SQUIGLINK",
+      "url": "https://squig.link/",
+      "tags": [
+        "EQ调节"
+      ]
     },
     {
-      "name": "PairDrop (file transfer LAN/WAN)",
+      "name": "PairDrop",
       "url": "https://pairdrop.net/",
-      "id": "93fbd6c9-7507-4d64-9bfa-43dbce452c9e"
+      "id": "93fbd6c9-7507-4d64-9bfa-43dbce452c9e",
+      "tags": [
+        "file transfer LAN",
+        "WAN"
+      ]
     },
     {
-      "name": "Steam社区(game/steam)",
+      "name": "Steam社区",
       "url": "https://steamcommunity.com/",
-      "id": "cd8fb26d-fe52-4ec6-8b4e-50b7cd3e1e10"
+      "id": "cd8fb26d-fe52-4ec6-8b4e-50b7cd3e1e10",
+      "tags": [
+        "game",
+        "steam"
+      ]
     },
     {
       "id": "54fe4088-a22c-4d28-82a4-62bc7a785c9c",
-      "name": "橙果短剧（porn/duanju/chengguo)",
-      "url": "https://qwe.dbcvzuzsw.cc/"
+      "name": "橙果短剧",
+      "url": "https://qwe.dbcvzuzsw.cc/",
+      "tags": [
+        "porn",
+        "duanju",
+        "chengguo"
+      ]
     },
     {
-      "name": "ThePornDude (porn/portal)",
+      "name": "ThePornDude",
       "url": "https://theporndude.com/",
-      "id": "5b18a375-5f29-4941-9d73-1b960591366d"
+      "id": "5b18a375-5f29-4941-9d73-1b960591366d",
+      "tags": [
+        "porn",
+        "portal"
+      ]
     },
     {
-      "name": "JavBus (porn)",
+      "name": "JavBus",
       "url": "https://www.javbus.com/?ref=porndude",
-      "id": "cfe92d12-b6f0-423b-bfb7-eddac9fe671c"
+      "id": "cfe92d12-b6f0-423b-bfb7-eddac9fe671c",
+      "tags": [
+        "porn"
+      ]
     },
     {
-      "name": "TCP Ping (host/test)",
+      "name": "TCP Ping",
       "url": "https://tcp.ping.pe",
-      "id": "318fb5d1-8638-4d71-82c1-f4171936438e"
+      "id": "318fb5d1-8638-4d71-82c1-f4171936438e",
+      "tags": [
+        "host",
+        "test"
+      ]
     },
     {
-      "name": "快嘴科技（portal)",
+      "name": "快嘴科技",
       "url": "https://kkzui.com/",
-      "id": "5d1c9bca-dd63-4101-944d-618b6e086be5"
+      "id": "5d1c9bca-dd63-4101-944d-618b6e086be5",
+      "tags": [
+        "portal"
+      ]
     },
     {
       "id": "8014e351-6fe6-45b6-a7c3-eba72f396a5f",
-      "name": "Phet (study/simulate)",
-      "url": "https://phet.colorado.edu/zh_CN"
+      "name": "Phet",
+      "url": "https://phet.colorado.edu/zh_CN",
+      "tags": [
+        "study",
+        "learn",
+        "simulator"
+      ]
     },
     {
-      "name": "身份生成（ID Generate)",
+      "name": "身份生成",
       "url": "https://www.shenfendaquan.com/",
-      "id": "e5e327e2-07e6-413b-9251-6cebdfe2ca6f"
+      "id": "e5e327e2-07e6-413b-9251-6cebdfe2ca6f",
+      "tags": [
+        "ID Generate"
+      ]
     },
     {
-      "name": "黄果短剧(porn/duanju)",
+      "id": "89719474-9cc5-43a9-931e-baba3ae6eb89",
+      "name": "黄果短剧",
       "url": "https://huangguoai.com/",
-      "id": "89719474-9cc5-43a9-931e-baba3ae6eb89"
+      "tags": [
+        "porn",
+        "duanju",
+        "huangguo"
+      ]
+    },
+    {
+      "name": "CS Major Simulator",
+      "url": "https://majors.im",
+      "id": "1fbc940b-e8dd-4588-8d1a-3e8d637fdc5e",
+      "tags": [
+        "cs2",
+        "major",
+        "simulator"
+      ]
     }
   ]
 }
