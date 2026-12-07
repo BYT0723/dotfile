@@ -7,6 +7,8 @@ bgutil-ytdlp-pot-provider
 chipmunk
 droidcam
 electron12-bin
+fcitx5-skin-fluentdark-git
+fcitx5-skin-fluentlight-git
 fcitx5-themes-candlelight
 feishu-bin
 ffcast

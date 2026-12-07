@@ -74,6 +74,8 @@ fcitx5-gtk
 fcitx5-mozc
 fcitx5-qt
 fcitx5-rime
+fcitx5-skin-fluentdark-git
+fcitx5-skin-fluentlight-git
 fcitx5-themes-candlelight
 fd
 feh
@@ -91,6 +93,7 @@ fprintd
 fzf
 gcr
 ghidra
+ghostty
 gifsicle
 git
 git-crypt
@@ -277,7 +280,9 @@ radeontop
 rclone
 resterm-bin
 resvg
-rime-ice-git
+rime-wanxiang-data
+rime-wanxiang-dict
+rime-wanxiang-pinyin
 ripgrep
 rmpc
 rocminfo
@@ -315,6 +320,7 @@ steam
 sunloginclient
 systray-x-common
 tcptraceroute
+tela-icon-theme-git
 telegram-desktop
 thunderbird
 tidy

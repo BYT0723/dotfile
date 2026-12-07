@@ -1,0 +1,3 @@
+patch:
+  # 默认英文模式
+  switches/@0/reset: 1
