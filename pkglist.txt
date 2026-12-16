@@ -45,6 +45,7 @@ cava
 ccal
 chipmunk
 chromium
+clamav
 cmake
 conky
 cowsay
@@ -146,6 +147,7 @@ lib32-mesa
 lib32-pipewire
 lib32-pipewire-jack
 lib32-vulkan-amdgpu-pro
+lib32-vulkan-radeon
 libcec
 libconfig
 libfprint
@@ -181,12 +183,12 @@ modemmanager
 mpc
 mpd
 mpdris2-rs
-mplayer
 mpv
 mpv-mpris
 mpv-osc-modern-git
 mpv-osc-thumbfast-git
 mpv-playlistmanager-git
+mpv-shim-default-shaders
 nasm
 ncdu
 ncmpcpp
@@ -220,8 +222,6 @@ obsidian
 offlineimap
 ollama
 oneko
-openai-codex
-openai-codex-voice
 openbsd-netcat
 opencode
 openfortivpn
@@ -269,6 +269,7 @@ pyenv
 python-cookiecutter
 python-openai-whisper
 python-pip
+python-playwright
 python-pynvim
 python-truststore
 qbittorrent
@@ -280,6 +281,7 @@ radeontop
 rclone
 resterm-bin
 resvg
+rime-ice-pinyin-git
 rime-wanxiang-data
 rime-wanxiang-dict
 rime-wanxiang-pinyin

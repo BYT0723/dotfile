@@ -861,6 +861,15 @@
         "major",
         "simulator"
       ]
+    },
+    {
+      "name": "opencode plugins",
+      "url": "https://www.opendock.net/plugins",
+      "id": "c72a2538-debc-47a5-9e2a-4ac2c814abf3",
+      "tags": [
+        "opencode",
+        "plugins"
+      ]
     }
   ]
 }

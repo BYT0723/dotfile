@@ -44,6 +44,8 @@ alias wallpapers='cd ~/.local/share/Steam/steamapps/workshop/content/431960'
 alias snapper-clean='sudo ~/.dwm/tools/snapper-clean.sh'
 
 # opencode
+alias oc='opencode'
+alias ocm='opencode mini'
 opencode-go-models() {
     curl -s https://opencode.ai/inference/go/v1/models \
         -H "Authorization: Bearer $OPENCODE_API_KEY" |
@@ -62,16 +64,16 @@ av-check() {
 
 tse() {
     if [ -t 0 ]; then
-        trans en:zh "$*"
+        trans -player 'mpv --no-config' en:zh "$*"
     else
-        trans en:zh "$(cat)"
+        trans -player 'mpv --no-config' en:zh "$(cat)"
     fi
 }
 
 tsc() {
     if [ -t 0 ]; then
-        trans zh:en "$*"
+        trans -player 'mpv --no-config' zh:en "$*"
     else
-        trans zh:en "$(cat)"
+        trans -player 'mpv --no-config' zh:en "$(cat)"
     fi
 }

@@ -1,3 +1,4 @@
 patch:
   "menu/page_size": 7
   __include: wanxiang_suggestion:/
+  #__include: rime_ice_suggestion:/
