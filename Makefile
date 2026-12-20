@@ -103,7 +103,7 @@ key-export:
 unlock:
 	@bash -euo pipefail -c '\
 		key_file="$(KEY_FILE)"; \
-		if [ -f .secret ] && ! head -c 8 .secret | grep -q GITCRYPT; then \
+		if [ -f .secret ] && ! head -c 9 .secret | grep -q GITCRYPT; then \
 			echo "✓ 仓库已解密，无需解锁"; exit 0; \
 		fi; \
 		read -rsp "粘贴 Base64 密钥: " b64; echo; \
@@ -123,7 +123,7 @@ unlock:
 # 前置检查：仓库文件必须已解密 (make unlock)
 # =========================
 check-decrypted:
-	@if head -c 8 ./.secret 2>/dev/null | grep -q GITCRYPT; then \
+	@if head -c 9 ./.secret 2>/dev/null | grep -q GITCRYPT; then \
 		echo "✗ 仓库仍为 git-crypt 密文，请先: make unlock"; \
 		exit 1; \
 	fi

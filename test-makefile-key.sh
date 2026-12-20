@@ -23,7 +23,7 @@ pass "key-export"
 
 # unlock decodes base64, saves mode 600, and invokes git-crypt unlock.
 mkdir -p "$tmp/work1" "$tmp/bin" "$tmp/home2"
-printf 'GITCRYPT\0fake' > "$tmp/work1/.secret"
+printf '\000GITCRYPT\0fake' > "$tmp/work1/.secret"
 cat > "$tmp/bin/git-crypt" <<EOF
 #!/usr/bin/env bash
 printf '%s\n' "\$@" > "$tmp/git-crypt.args"
@@ -38,7 +38,7 @@ pass "unlock valid base64"
 
 # Invalid input must fail without overwriting an existing key.
 mkdir -p "$tmp/work2" "$tmp/home3"
-printf 'GITCRYPT\0fake' > "$tmp/work2/.secret"
+printf '\000GITCRYPT\0fake' > "$tmp/work2/.secret"
 printf 'keep' > "$tmp/home3/dotfile-crypt.key"
 if printf 'not-base64!!\n' | (cd "$tmp/work2" && HOME="$tmp/home3" PATH="$tmp/bin:$PATH" make -s -f "$repo_dir/Makefile" unlock) >/dev/null 2>&1; then
   fail "invalid base64 accepted"
@@ -48,7 +48,7 @@ pass "unlock rejects invalid base64"
 
 # Valid base64 with wrong decoded content must also fail.
 mkdir -p "$tmp/work3" "$tmp/home4"
-printf 'GITCRYPT\0fake' > "$tmp/work3/.secret"
+printf '\000GITCRYPT\0fake' > "$tmp/work3/.secret"
 wrong_b64=$(printf 'short' | base64 -w 0)
 if printf '%s\n' "$wrong_b64" | (cd "$tmp/work3" && HOME="$tmp/home4" PATH="$tmp/bin:$PATH" make -s -f "$repo_dir/Makefile" unlock) >/dev/null 2>&1; then
   fail "wrong key content accepted"
@@ -62,3 +62,17 @@ printf 'plaintext secret' > "$tmp/work4/.secret"
 (cd "$tmp/work4" && HOME="$tmp/home5" PATH="$tmp/bin:$PATH" make -s -f "$repo_dir/Makefile" unlock < /dev/null)
 [[ ! -e "$tmp/home5/dotfile-crypt.key" ]] || fail "already unlocked wrote key"
 pass "unlock skips already decrypted repo"
+
+# check-decrypted rejects real git-crypt ciphertext (leading NUL + GITCRYPT).
+mkdir -p "$tmp/work6"
+printf '\000GITCRYPT\0fake' > "$tmp/work6/.secret"
+if (cd "$tmp/work6" && make -s -f "$repo_dir/Makefile" check-decrypted) >/dev/null 2>&1; then
+  fail "check-decrypted accepted ciphertext"
+fi
+pass "check-decrypted rejects ciphertext"
+
+# check-decrypted accepts plaintext.
+mkdir -p "$tmp/work7"
+printf 'plaintext secret' > "$tmp/work7/.secret"
+(cd "$tmp/work7" && make -s -f "$repo_dir/Makefile" check-decrypted)
+pass "check-decrypted accepts plaintext"
