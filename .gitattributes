@@ -5,3 +5,6 @@
 dae/config.dae filter=git-crypt diff=git-crypt
 sing-box/client/config.json filter=git-crypt diff=git-crypt
 sing-box/server/config.json filter=git-crypt diff=git-crypt
+nebula/*.crt filter=git-crypt diff=git-crypt
+nebula/*.key filter=git-crypt diff=git-crypt
+nebula/config-*.yaml filter=git-crypt diff=git-crypt
