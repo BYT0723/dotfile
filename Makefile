@@ -88,11 +88,43 @@ update:
 DOTFILES = .xprofile .profile .aliases .bashrc .zshrc .zimrc .secret
 
 # =========================
-# 前置检查：仓库文件必须已解密 (git-crypt unlock)
+# git-crypt 密钥备份 / 解锁
+# =========================
+KEY_FILE ?= $(HOME)/dotfile-crypt.key
+
+.PHONY: key-export unlock
+
+# 输出当前密钥的 Base64，保存到密码管理器
+key-export:
+	@test -f "$(KEY_FILE)" || { echo "✗ 密钥不存在: $(KEY_FILE)" >&2; exit 1; }
+	@base64 -w 0 "$(KEY_FILE)"; echo
+
+# 粘贴 Base64 密钥 → 保存到 $(KEY_FILE) → 解锁仓库
+unlock:
+	@bash -euo pipefail -c '\
+		key_file="$(KEY_FILE)"; \
+		if [ -f .secret ] && ! head -c 8 .secret | grep -q GITCRYPT; then \
+			echo "✓ 仓库已解密，无需解锁"; exit 0; \
+		fi; \
+		read -rsp "粘贴 Base64 密钥: " b64; echo; \
+		tmp=$$(mktemp); trap "rm -f \"$$tmp\"" EXIT; \
+		if ! printf "%s" "$$b64" | tr -d "[:space:]" | base64 -d > "$$tmp"; then \
+			echo "✗ Base64 密钥无效" >&2; exit 1; \
+		fi; \
+		if [ "$$(wc -c < "$$tmp")" -ne 148 ] || ! printf "\000GITCRYPTKEY" | cmp -s -n 12 - "$$tmp"; then \
+			echo "✗ 密钥内容无效" >&2; exit 1; \
+		fi; \
+		install -m 600 "$$tmp" "$$key_file"; \
+		git-crypt unlock "$$key_file"; \
+		echo "✓ 已解锁"; \
+	'
+
+# =========================
+# 前置检查：仓库文件必须已解密 (make unlock)
 # =========================
 check-decrypted:
 	@if head -c 8 ./.secret 2>/dev/null | grep -q GITCRYPT; then \
-		echo "✗ 仓库仍为 git-crypt 密文，请先: git-crypt unlock ~/.dotfile-crypt.key"; \
+		echo "✗ 仓库仍为 git-crypt 密文，请先: make unlock"; \
 		exit 1; \
 	fi
 
