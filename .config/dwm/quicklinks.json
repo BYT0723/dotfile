@@ -205,9 +205,9 @@
       "tags": []
     },
     {
-      "name": "Go Package Doc",
-      "url": "https://pkg.go.dev/",
       "id": "ff7df25f-6cbe-407a-9bea-2ffc8104fe56",
+      "name": "Go Package Document",
+      "url": "https://pkg.go.dev/",
       "tags": [
         "golang",
         "doc"
@@ -306,15 +306,6 @@
       "id": "a6ef2cda-7c86-479e-a72b-0724e8eb37ab",
       "tags": [
         "singbox"
-      ]
-    },
-    {
-      "name": "Sing-Box UI",
-      "url": "http://127.0.0.1:9090/",
-      "id": "608a451b-8fa0-4822-9ee8-592c4a64090b",
-      "tags": [
-        "singbox",
-        "ui"
       ]
     },
     {
@@ -616,10 +607,9 @@
     },
     {
       "id": "e5dd4552-5e56-4961-8fc9-56847b37c872",
-      "name": "51吃瓜",
+      "name": "吃瓜",
       "url": "https://chigua.com/",
       "tags": [
-        "51cg",
         "porn",
         "chigua"
       ]
@@ -863,12 +853,24 @@
       ]
     },
     {
+      "id": "c72a2538-debc-47a5-9e2a-4ac2c814abf3",
       "name": "opencode plugins",
       "url": "https://www.opendock.net/plugins",
-      "id": "c72a2538-debc-47a5-9e2a-4ac2c814abf3",
       "tags": [
         "opencode",
-        "plugins"
+        "plugins",
+        "ai"
+      ]
+    },
+    {
+      "name": "opencode config document",
+      "url": "https://opencode.ai/docs/config/",
+      "id": "32418554-5a94-43ea-afb7-255dc8837e96",
+      "tags": [
+        "opencode",
+        "ai",
+        "doc",
+        "config"
       ]
     }
   ]

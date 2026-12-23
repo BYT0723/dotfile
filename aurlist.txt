@@ -4,6 +4,7 @@ amf-amdgpu-pro
 another-redis-desktop-manager-bin
 aurelia-bin
 bgutil-ytdlp-pot-provider
+bibata-cursor-theme-bin
 chipmunk
 droidcam
 electron12-bin

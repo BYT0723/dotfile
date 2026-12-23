@@ -10,9 +10,10 @@
   },
   "session": {
     "sidebar": "auto",
-    "scrollbar": false,
+    "scrollbar": true,
     "thinking": "show",
-    "tps": true
+    "tps": true,
+    "submit_scroll": "bottom"
   },
   "animations": true,
   "terminal": {

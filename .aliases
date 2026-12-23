@@ -45,12 +45,6 @@ alias snapper-clean='sudo ~/.dwm/tools/snapper-clean.sh'
 
 # opencode
 alias oc='opencode'
-alias ocm='opencode mini'
-opencode-go-models() {
-    curl -s https://opencode.ai/inference/go/v1/models \
-        -H "Authorization: Bearer $OPENCODE_API_KEY" |
-        jq -r '.data[].id'
-}
 
 # jellyfin video class tool
 av-archive() {

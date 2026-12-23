@@ -1,8 +1,8 @@
 [mgr]
 ratio          = [ 1, 2, 7]
-sort_by        = "alphabetical"
+sort_by        = "mtime"
 sort_sensitive = false
-sort_reverse 	 = false
+sort_reverse   = false
 sort_dir_first = true
 sort_translit  = false
 linemode       = "none"
@@ -15,7 +15,7 @@ title_format   = "Wallpaper Setting"
 [preview]
 wrap            = "yes"
 tab_size        = 2
-max_width       = 1920
-max_height      = 1080
-cache_dir       = "~/.cache/yazi-wallpaper"
+max_width       = 1280
+max_height      = 720
+cache_dir       = "~/.cache/yazi"
 image_delay     = 100

@@ -3,8 +3,8 @@ export PATH="$HOME/.npm-global/bin:$PATH"
 export BROWSER=firefox
 export EDITOR=nvim
 export FILEMANAGER=pcmanfm
-export TERMINAL=kitty
-export TERM=xterm-256color
+export TERMINAL=st
+#export TERM=xterm-256color
 
 # wine
 # export WINEPREFIX=~/.local/lib/wine-wechat/default/

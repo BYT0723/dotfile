@@ -11,6 +11,8 @@
 
     gap_size = 8
 
+    sort = update
+
     font = "CaskaydiaCove Nerd Font 14"
 
     # The format of the message.  Possible variables are:

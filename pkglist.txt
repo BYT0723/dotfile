@@ -30,7 +30,9 @@ base-devel
 batsignal
 bc
 bgutil-ytdlp-pot-provider
+bibata-cursor-theme-bin
 bind
+bitwarden
 blender
 blueman
 bluez
@@ -47,6 +49,7 @@ chipmunk
 chromium
 clamav
 cmake
+code
 conky
 cowsay
 cronie
@@ -193,6 +196,7 @@ nasm
 ncdu
 ncmpcpp
 ncpamixer
+nebula
 neomutt
 neovim
 net-snmp
@@ -324,6 +328,9 @@ systray-x-common
 tcptraceroute
 tela-icon-theme-git
 telegram-desktop
+tesseract-data-chi_sim
+tesseract-data-chi_tra
+tesseract-data-eng
 thunderbird
 tidy
 tigervnc
@@ -509,7 +516,6 @@ zathura-cb
 zathura-djvu
 zathura-pdf-mupdf
 zathura-ps
-zerotier-one
 zip
 zoxide
 zsh
