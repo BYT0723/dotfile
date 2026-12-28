@@ -18,6 +18,7 @@ kvantum-theme-whitesur-git
 lib32-amdgpu-pro-oglp
 lib32-vulkan-amdgpu-pro
 linuxqq
+mechsim
 mpdris2-rs
 mpv-playlistmanager-git
 ncpamixer

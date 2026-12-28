@@ -34,8 +34,8 @@
       "duration": 15,
       "random_type": "web",
       "video-render": {
-        "fps": 30,
-        "volume": 0
+        "fps": 60,
+        "volume": 100
       },
       "random_image_dir_dark": "~/Desktop/Wallpapers/landscape/image/common/dark",
       "random_video_dir_dark": "~/Desktop/Wallpapers/landscape/video/common/dark",

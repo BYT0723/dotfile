@@ -56,18 +56,18 @@ av-check() {
     bash "$HOME/.dwm/tools/avtool.sh" check "$@"
 }
 
-tse() {
+ts() {
     if [ -t 0 ]; then
-        trans -player 'mpv --no-config' en:zh "$*"
+        trans -no-auto -sp -player 'mpv --no-config' :zh "$*"
     else
-        trans -player 'mpv --no-config' en:zh "$(cat)"
+        trans -no-auto -sp -player 'mpv --no-config' :zh "$(cat)"
     fi
 }
 
 tsc() {
     if [ -t 0 ]; then
-        trans -player 'mpv --no-config' zh:en "$*"
+        trans -b -p -player 'mpv --no-config' :en "$*"
     else
-        trans -player 'mpv --no-config' zh:en "$(cat)"
+        trans -b -p -player 'mpv --no-config' :en "$(cat)"
     fi
 }

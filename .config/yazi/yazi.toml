@@ -15,8 +15,8 @@ title_format   = "Yazi: {cwd}"
 [preview]
 wrap            = "yes"
 tab_size        = 2
-max_width       = 1280
-max_height      = 720
+max_width       = 1920
+max_height      = 1080
 cache_dir       = "~/.cache/yazi"
 image_delay     = 100
 # image_filter    = "lanczos3"

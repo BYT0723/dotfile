@@ -872,6 +872,15 @@
         "doc",
         "config"
       ]
+    },
+    {
+      "name": "Mechvibes Sound Packs",
+      "url": "https://mechvibes.com/sound-packs",
+      "id": "be8775b4-ad4c-4392-b9d5-d4539dfbf5b3",
+      "tags": [
+        "keystroke",
+        "sound effects"
+      ]
     }
   ]
 }

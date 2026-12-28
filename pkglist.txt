@@ -88,6 +88,7 @@ ffcast
 ffmpeg
 ffmpegthumbnailer
 firefox
+firefox-i18n-zh-cn
 flameshot
 flatpak
 fluidsynth
@@ -97,7 +98,6 @@ fprintd
 fzf
 gcr
 ghidra
-ghostty
 gifsicle
 git
 git-crypt
@@ -179,6 +179,7 @@ mariadb-libs
 mate-polkit
 mate-power-manager
 mda.lv2
+mechsim
 mesa-utils
 meson
 minidlna
@@ -420,7 +421,6 @@ usb_modeswitch
 usbmuxd
 usbutils
 uthash
-uv
 v4l2loopback-dc-dkms
 v4l2loopback-utils
 vala
@@ -504,7 +504,6 @@ xsel
 xsettings-client
 xsettingsd
 xss-lock
-xterm
 xunlei-bin
 yad
 yarn

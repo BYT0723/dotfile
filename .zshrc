@@ -147,6 +147,3 @@ fi
 
 # OpenClaw Completion
 [ -f '/home/walter/.openclaw/completions/openclaw.zsh' ] && source '/home/walter/.openclaw/completions/openclaw.zsh'
-# >>> omo installer >>>
-export PATH="/home/walter/.local/bin:$PATH"
-# <<< omo installer <<<
