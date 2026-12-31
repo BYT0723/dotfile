@@ -87,6 +87,10 @@
     appname = "Music Player Daemon"
     history_ignore = yes
 
+[mechsim]
+    appname = "mechsim"
+    history_ignore = yes
+
 [history-ignore]
     category = "history-ignore"
     history_ignore = yes

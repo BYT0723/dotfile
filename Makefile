@@ -15,7 +15,6 @@ CONFIG_DIRS = \
 	gtk-2.0 \
 	gtk-3.0 \
 	gtk-4.0 \
-	jellyfin-mpv-shim \
 	kitty \
 	mpd \
 	mpv \

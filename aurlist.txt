@@ -13,6 +13,7 @@ fcitx5-skin-fluentlight-git
 fcitx5-themes-candlelight
 feishu-bin
 ffcast
+jellyfin-desktop
 kvantum-theme-orchis-git
 kvantum-theme-whitesur-git
 lib32-amdgpu-pro-oglp

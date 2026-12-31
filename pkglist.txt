@@ -81,6 +81,7 @@ fcitx5-rime
 fcitx5-skin-fluentdark-git
 fcitx5-skin-fluentlight-git
 fcitx5-themes-candlelight
+fcitx5-vinput
 fd
 feh
 feishu-bin
@@ -97,7 +98,9 @@ fontforge
 fprintd
 fzf
 gcr
+geoclue
 ghidra
+ghostty
 gifsicle
 git
 git-crypt
@@ -131,7 +134,8 @@ htop
 imv
 inetutils
 isync
-jellyfin-mpv-shim
+jdk8-openjdk
+jellyfin-desktop
 joshuto
 jq
 keyd
@@ -166,6 +170,9 @@ linux-headers
 linux-lts
 linux-lts-docs
 linux-lts-headers
+linux-zen
+linux-zen-docs
+linux-zen-headers
 linuxqq
 lld
 localsend
@@ -199,6 +206,7 @@ ncmpcpp
 ncpamixer
 nebula
 neomutt
+neovide
 neovim
 net-snmp
 net-tools
@@ -442,6 +450,8 @@ wine-mono
 wireless-regdb
 wireshark-qt
 wmctrl
+wpewebkit
+wpewebkit-docs
 x11vnc
 xarchiver
 xautolock
@@ -504,6 +514,7 @@ xsel
 xsettings-client
 xsettingsd
 xss-lock
+xterm
 xunlei-bin
 yad
 yarn
